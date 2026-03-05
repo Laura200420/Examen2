@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Validación de Usuario</title>
+    <link rel="stylesheet" href="sidecss.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>Validación de Usuario</h1>
+
+    <form id="formulario">
+        <label>Nombre</label>
+        <input type="text" id="nombre" placeholder="Ingrese su nombre">
+
+        <label>Edad</label>
+        <input type="number" id="edad" placeholder="Ingrese su edad">
+
+        <button type="submit">Validar</button>
+    </form>
+
+    <!-- Spinner -->
+    <div id="loader" class="loader oculto"></div>
+
+    <p id="mensaje"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
